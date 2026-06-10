@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swastik Homes – Jaipur's Most Trusted Real Estate Consultants</title>
+  <meta name="description" content="Buy, sell or invest in property in Jaipur with Swastik Homes. 15+ years experience, 2400+ transactions, 4.9★ rated. Free consultation. Call +91 94140 63100." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">S</div>
+        <div class="logo-text">
+          <span class="logo-name">Swastik <em>Homes</em></span>
+          <span class="logo-tag">Jaipur's Most Trusted</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#properties">Properties</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#loans">Home Loans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <div class="nav-cta">
+        <a href="tel:+919414063100" class="nav-phone">📞 +91 94140 63100</a>
+        <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="btn-primary">WhatsApp Us</a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#properties" onclick="closeMobile()">Properties</a>
+      <a href="#services"   onclick="closeMobile()">Services</a>
+      <a href="#about"      onclick="closeMobile()">About Us</a>
+      <a href="#loans"      onclick="closeMobile()">Home Loans</a>
+      <a href="#contact"    onclick="closeMobile()">Contact</a>
+      <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="btn-primary" style="text-align:center;margin-top:8px;">WhatsApp Now</a>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Slideshow BG -->
+    <div class="hero-slides">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1600&q=85')"></div>
+      <div class="slide"       style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=85')"></div>
+      <div class="slide"       style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=85')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="eyebrow">
+        <span class="dot"></span>
+        Jaipur's Most Trusted Real Estate Consultants
+      </div>
+
+      <h1 class="hero-title">
+        Find Your<br>
+        <em>Dream Home</em><br>
+        in Jaipur
+      </h1>
+
+      <p class="hero-sub">
+        Trusted by thousands of buyers and investors across Jaipur.<br>
+        15 years of expertise · 2,400+ successful transactions.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#properties" class="btn-primary">Explore Properties →</a>
+        <a href="#contact"    class="btn-outline-white">Book Free Consultation</a>
+        <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="btn-whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Now
+        </a>
+      </div>
+
+      <!-- Slide dots -->
+      <div class="slide-dots" id="slideDots">
+        <button class="sdot active" onclick="goSlide(0)"></button>
+        <button class="sdot"        onclick="goSlide(1)"></button>
+        <button class="sdot"        onclick="goSlide(2)"></button>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="stats-strip">
+      <div class="stat-item">
+        <div class="stat-val">15+</div>
+        <div class="stat-lbl">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">2,400+</div>
+        <div class="stat-lbl">Transactions</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">4.9★</div>
+        <div class="stat-lbl">Google Rating</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-val">186+</div>
+        <div class="stat-lbl">Reviews</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SEARCH
+  ═══════════════════════════════════════════ -->
+  <section class="search-section" id="search">
+    <div class="container">
+
+      <div class="search-tabs">
+        <button class="stab active" onclick="setTab(this,'Buy')">Buy</button>
+        <button class="stab"        onclick="setTab(this,'Rent')">Rent</button>
+        <button class="stab"        onclick="setTab(this,'Invest')">Invest</button>
+        <button class="stab"        onclick="setTab(this,'New Projects')">New Projects</button>
+      </div>
+
+      <div class="search-card">
+        <div class="search-grid">
+          <div class="field-group col-2">
+            <label>Location</label>
+            <input type="text" placeholder="Vaishali Nagar, Mansarovar…" />
+          </div>
+          <div class="field-group">
+            <label>Property Type</label>
+            <select>
+              <option>All Types</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Plot</option>
+              <option>Commercial</option>
+              <option>Farmhouse</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label>Budget</label>
+            <select>
+              <option>Any Budget</option>
+              <option>Under ₹50 Lac</option>
+              <option>₹50L – 1 Cr</option>
+              <option>₹1 – 2 Cr</option>
+              <option>₹2 – 5 Cr</option>
+              <option>₹5 Cr+</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label>&nbsp;</label>
+            <button class="btn-search">🔍 Search</button>
+          </div>
+        </div>
+
+        <div class="bhk-row">
+          <div class="bhk-chips" id="bhkChips">
+            <button class="chip active" onclick="selectChip(this)">Any BHK</button>
+            <button class="chip"        onclick="selectChip(this)">1 BHK</button>
+            <button class="chip"        onclick="selectChip(this)">2 BHK</button>
+            <button class="chip"        onclick="selectChip(this)">3 BHK</button>
+            <button class="chip"        onclick="selectChip(this)">4+ BHK</button>
+          </div>
+          <div class="quick-tags">
+            <span>Ready to Move</span>
+            <span>Under ₹1 Crore</span>
+            <span>RERA Approved</span>
+            <span>Near Metro</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       MARQUEE
+  ═══════════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>• 4.9 ★ Google Rated</span>
+      <span>• 186+ Verified Reviews</span>
+      <span>• 2,400+ Successful Transactions</span>
+      <span>• Jaipur's Most Trusted Since 2009</span>
+      <span>• Free Property Consultation</span>
+      <span>• RERA Verified Listings Only</span>
+      <span>• 12+ Bank Home Loan Partners</span>
+      <span>• Legal Verification Included</span>
+      <span>• 4.9 ★ Google Rated</span>
+      <span>• 186+ Verified Reviews</span>
+      <span>• 2,400+ Successful Transactions</span>
+      <span>• Jaipur's Most Trusted Since 2009</span>
+      <span>• Free Property Consultation</span>
+      <span>• RERA Verified Listings Only</span>
+      <span>• 12+ Bank Home Loan Partners</span>
+      <span>• Legal Verification Included</span>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       FEATURED PROPERTIES
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-cream" id="properties">
+    <div class="container">
+
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow-label">Handpicked Collection</p>
+          <h2 class="section-title">Featured Properties</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <p class="section-sub">Curated listings across Jaipur's most coveted addresses — verified, RERA-compliant and ready for viewing.</p>
+      </div>
+
+      <div class="props-grid">
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=80" alt="3 BHK Luxury Villa" loading="lazy" />
+            <span class="prop-tag tag-featured">Featured</span>
+            <span class="prop-type">Villa</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹1.85 Cr</div>
+            <h3 class="prop-title">3 BHK Luxury Villa</h3>
+            <p class="prop-loc">📍 Vaishali Nagar, Jaipur</p>
+            <div class="prop-specs">
+              <span>🛏 3 Bed</span>
+              <span>🚿 3 Bath</span>
+              <span>📐 2,200 sq.ft</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=700&q=80" alt="2 BHK Apartment" loading="lazy" />
+            <span class="prop-tag tag-new">New Launch</span>
+            <span class="prop-type">Apartment</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹68 Lac</div>
+            <h3 class="prop-title">2 BHK Premium Apartment</h3>
+            <p class="prop-loc">📍 Mansarovar, Jaipur</p>
+            <div class="prop-specs">
+              <span>🛏 2 Bed</span>
+              <span>🚿 2 Bath</span>
+              <span>📐 1,150 sq.ft</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=700&q=80" alt="Commercial Plot" loading="lazy" />
+            <span class="prop-tag tag-invest">Investment</span>
+            <span class="prop-type">Plot</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹2.40 Cr</div>
+            <h3 class="prop-title">Commercial Plot – Ajmer Road</h3>
+            <p class="prop-loc">📍 Ajmer Road, Jaipur</p>
+            <div class="prop-specs">
+              <span>📐 500 sq.yd</span>
+              <span>✅ RERA Approved</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=700&q=80" alt="Farmhouse" loading="lazy" />
+            <span class="prop-tag tag-luxury">Luxury</span>
+            <span class="prop-type">Farmhouse</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹4.20 Cr</div>
+            <h3 class="prop-title">5 BHK Farmhouse with Pool</h3>
+            <p class="prop-loc">📍 Kukas, Jaipur</p>
+            <div class="prop-specs">
+              <span>🛏 5 Bed</span>
+              <span>🚿 4 Bath</span>
+              <span>📐 4,500 sq.ft</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=700&q=80" alt="Penthouse" loading="lazy" />
+            <span class="prop-tag tag-luxury">Exclusive</span>
+            <span class="prop-type">Penthouse</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹3.60 Cr</div>
+            <h3 class="prop-title">4 BHK Penthouse</h3>
+            <p class="prop-loc">📍 C-Scheme, Jaipur</p>
+            <div class="prop-specs">
+              <span>🛏 4 Bed</span>
+              <span>🚿 4 Bath</span>
+              <span>📐 3,200 sq.ft</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+        <div class="prop-card">
+          <div class="prop-img">
+            <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=700&q=80" alt="Shop Space" loading="lazy" />
+            <span class="prop-tag tag-ready">Ready to Move</span>
+            <span class="prop-type">Commercial</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹95 Lac</div>
+            <h3 class="prop-title">Shop Space – Main Market</h3>
+            <p class="prop-loc">📍 Tonk Road, Jaipur</p>
+            <div class="prop-specs">
+              <span>📐 480 sq.ft</span>
+              <span>✅ Ready Possession</span>
+            </div>
+            <a href="#contact" class="btn-card">View Details →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="center-btn">
+        <a href="#contact" class="btn-outline-forest">View All Properties →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CATEGORIES
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="section-header center">
+        <p class="eyebrow-label">Browse by Type</p>
+        <h2 class="section-title">Property Categories</h2>
+        <div class="gold-rule center"></div>
+      </div>
+
+      <div class="cat-grid">
+        <a href="#properties" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&q=80" alt="Apartments" loading="lazy" />
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><h3>Apartments</h3><span>48 listings</span></div>
+        </a>
+        <a href="#properties" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500&q=80" alt="Villas" loading="lazy" />
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><h3>Villas</h3><span>23 listings</span></div>
+        </a>
+        <a href="#properties" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=500&q=80" alt="Plots" loading="lazy" />
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><h3>Plots</h3><span>35 listings</span></div>
+        </a>
+        <a href="#properties" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=500&q=80" alt="Commercial" loading="lazy" />
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><h3>Commercial</h3><span>17 listings</span></div>
+        </a>
+        <a href="#properties" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=500&q=80" alt="Farmhouses" loading="lazy" />
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><h3>Farmhouses</h3><span>11 listings</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-cream" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image side -->
+        <div class="about-img-col">
+          <div class="about-main-img">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Swastik Homes Office" loading="lazy" />
+          </div>
+          <div class="about-badge-years float-anim">
+            <div class="badge-val">15+</div>
+            <div class="badge-lbl">Years of Excellence</div>
+            <div class="badge-stars">★★★★★</div>
+          </div>
+          <div class="about-badge-deals">
+            <div class="badge-val">2,400+</div>
+            <div class="badge-lbl">Happy Families</div>
+          </div>
+        </div>
+
+        <!-- Content side -->
+        <div class="about-content">
+          <p class="eyebrow-label">About Us</p>
+          <h2 class="section-title">Jaipur's Premier<br><em>Property Experts</em></h2>
+          <div class="gold-rule"></div>
+
+          <p class="about-para">
+            Founded by <strong>Mr. Manoj Bhardwaj</strong>, Swastik Homes has been Jaipur's most trusted real estate consultancy since 2009. Deep-rooted in Vaishali Nagar with unmatched knowledge of every micro-market across the Pink City.
+          </p>
+          <p class="about-para light">
+            We handle everything — property search, legal verification, home loan facilitation and registration — so your journey is seamless from the first inquiry to the final handover.
+          </p>
+
+          <ul class="usp-list">
+            <li>✅ Zero brokerage surprises — full fee transparency upfront</li>
+            <li>✅ RERA registered listings only</li>
+            <li>✅ Dedicated relationship manager for every client</li>
+            <li>✅ Post-purchase assistance included at no extra cost</li>
+          </ul>
+
+          <div class="achieve-grid">
+            <div class="achieve-item">
+              <span class="achieve-icon">🏆</span>
+              <div><strong>4.9 ★ Rated</strong><span>186+ verified Google reviews</span></div>
+            </div>
+            <div class="achieve-item">
+              <span class="achieve-icon">🤝</span>
+              <div><strong>2,400+ Deals</strong><span>Successful transactions closed</span></div>
+            </div>
+            <div class="achieve-item">
+              <span class="achieve-icon">⚖️</span>
+              <div><strong>Legal Support</strong><span>End-to-end title & RERA checks</span></div>
+            </div>
+            <div class="achieve-item">
+              <span class="achieve-icon">🏦</span>
+              <div><strong>12+ Bank Tie-ups</strong><span>Fastest home loan approvals</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-forest" id="services">
+    <div class="container">
+
+      <div class="section-header center">
+        <p class="eyebrow-label gold">What We Offer</p>
+        <h2 class="section-title white">Our Services</h2>
+        <div class="gold-rule center"></div>
+        <p class="section-sub white-sub">From finding the right property to completing the paperwork — we handle it all.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-icon">🏠</div>
+          <h3>Property Buying</h3>
+          <p>End-to-end home purchase support, from search to registration.</p>
+          <a href="#contact">Learn more →</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">💰</div>
+          <h3>Property Selling</h3>
+          <p>Sell faster, earn more. Access our network of 500+ active buyers.</p>
+          <a href="#contact">Learn more →</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">📊</div>
+          <h3>Investment Advisory</h3>
+          <p>Data-driven strategies to grow your real estate portfolio in Jaipur.</p>
+          <a href="#contact">Learn more →</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">🏦</div>
+          <h3>Home Loan Support</h3>
+          <p>Best rates from 12+ banks. Fast approvals, minimal paperwork.</p>
+          <a href="#loans">Learn more →</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">🏢</div>
+          <h3>Commercial Property</h3>
+          <p>Office, retail and warehouse spaces in prime Jaipur locations.</p>
+          <a href="#contact">Learn more →</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-icon">⚖️</div>
+          <h3>Legal Verification</h3>
+          <p>Title checks, RERA compliance and encumbrance clearance.</p>
+          <a href="#contact">Learn more →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       EMI CALCULATOR
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-ivory" id="loans">
+    <div class="container">
+      <div class="section-header center">
+        <p class="eyebrow-label">Financial Planning</p>
+        <h2 class="section-title">EMI Calculator</h2>
+        <div class="gold-rule center"></div>
+      </div>
+
+      <div class="emi-wrapper">
+        <div class="emi-form">
+          <div class="emi-field">
+            <label>Loan Amount (₹)</label>
+            <input type="number" id="loanAmt" value="5000000" min="100000" step="50000" oninput="calcEMI()" />
+            <span class="emi-display" id="loanDisplay">₹50,00,000</span>
+          </div>
+          <div class="emi-field">
+            <label>Interest Rate (% per year)</label>
+            <input type="range" id="loanRate" value="8.5" min="6" max="15" step="0.1" oninput="calcEMI()" />
+            <span class="emi-display" id="rateDisplay">8.5%</span>
+          </div>
+          <div class="emi-field">
+            <label>Loan Tenure (Years)</label>
+            <input type="range" id="loanTenure" value="20" min="1" max="30" step="1" oninput="calcEMI()" />
+            <span class="emi-display" id="tenureDisplay">20 Years</span>
+          </div>
+        </div>
+
+        <div class="emi-result">
+          <div class="emi-result-main">
+            <div class="emi-label">Monthly EMI</div>
+            <div class="emi-amount" id="emiAmount">₹43,391</div>
+          </div>
+          <div class="emi-breakdown">
+            <div class="emi-row"><span>Principal Amount</span><span id="emiPrincipal">₹50,00,000</span></div>
+            <div class="emi-row"><span>Total Interest</span><span id="emiInterest">₹54,13,840</span></div>
+            <div class="emi-row total"><span>Total Amount</span><span id="emiTotal">₹1,04,13,840</span></div>
+          </div>
+          <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%2C%20I%20want%20help%20with%20home%20loan." target="_blank" class="btn-primary" style="width:100%;text-align:center;margin-top:16px;">Get Home Loan →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-cream" id="testimonials">
+    <div class="container">
+      <div class="section-header center">
+        <p class="eyebrow-label">Client Stories</p>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="gold-rule center"></div>
+      </div>
+
+      <div class="testi-big" id="testiBig">
+        <div class="testi-quote">"</div>
+        <blockquote id="testiText">Swastik Homes made our first purchase completely effortless. Mr. Manoj's guidance was genuine and transparent — no pressure, just honest expertise. Couldn't have done it without them.</blockquote>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar" id="testiAvatar">RS</div>
+          <div>
+            <div class="testi-name" id="testiName">Rahul Sharma</div>
+            <div class="testi-role" id="testiRole">Homebuyer · Vaishali Nagar</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-cards" id="testiCards">
+        <div class="testi-card active" onclick="setTesti(0)">
+          <div class="tc-stars">★★★★★</div>
+          <p>"Mr. Manoj's guidance was genuine and transparent — no pressure, just honest expertise."</p>
+          <div class="tc-author"><span class="tc-av">RS</span><div><strong>Rahul Sharma</strong><small>Homebuyer · Vaishali Nagar</small></div></div>
+        </div>
+        <div class="testi-card" onclick="setTesti(1)">
+          <div class="tc-stars">★★★★★</div>
+          <p>"Their knowledge of Jaipur's micro-markets is truly exceptional. Every property has given excellent returns."</p>
+          <div class="tc-author"><span class="tc-av">PA</span><div><strong>Priya Agarwal</strong><small>Property Investor · Jaipur</small></div></div>
+        </div>
+        <div class="testi-card" onclick="setTesti(2)">
+          <div class="tc-stars">★★★★★</div>
+          <p>"As an NRI I was nervous about buying remotely. Swastik Homes managed everything with full transparency."</p>
+          <div class="tc-author"><span class="tc-av">VJ</span><div><strong>Vikash Joshi</strong><small>NRI Buyer · Dubai</small></div></div>
+        </div>
+        <div class="testi-card" onclick="setTesti(3)">
+          <div class="tc-stars">★★★★★</div>
+          <p>"We found our dream home within budget. They were patient, available and never pushy. Felt like family."</p>
+          <div class="tc-author"><span class="tc-av">SM</span><div><strong>Sunita Meena</strong><small>2 BHK Buyer · Mansarovar</small></div></div>
+        </div>
+      </div>
+
+      <div class="google-badge">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        <strong>4.9 / 5 — 186+ Reviews on Google</strong>
+        <span>★★★★★</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════ -->
+  <section class="section bg-ivory" id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <p class="eyebrow-label">Get In Touch</p>
+        <h2 class="section-title">Book Free Consultation</h2>
+        <div class="gold-rule center"></div>
+        <p class="section-sub">Talk to our property experts today. Free consultation, zero pressure, complete transparency.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-wrap">
+          <form class="contact-form" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-field">
+                <label>Your Name *</label>
+                <input type="text" placeholder="Ramesh Kumar" required />
+              </div>
+              <div class="form-field">
+                <label>Phone Number *</label>
+                <input type="tel" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Email Address</label>
+              <input type="email" placeholder="ramesh@email.com" />
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>I am looking to</label>
+                <select>
+                  <option>Buy Property</option>
+                  <option>Sell Property</option>
+                  <option>Rent Property</option>
+                  <option>Invest in Property</option>
+                  <option>Home Loan</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Budget</label>
+                <select>
+                  <option>Any Budget</option>
+                  <option>Under ₹50 Lac</option>
+                  <option>₹50L – 1 Cr</option>
+                  <option>₹1 – 2 Cr</option>
+                  <option>₹2 – 5 Cr</option>
+                  <option>₹5 Cr+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Tell us about your property requirements…"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%">Send Enquiry →</button>
+            <p class="form-note">We respond within 30 minutes during business hours.</p>
+          </form>
+        </div>
+
+        <!-- Info -->
+        <div class="contact-info">
+          <div class="ci-card">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Office Address</strong>
+              <p>Vaishali Nagar, Jaipur,<br>Rajasthan – 302021</p>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <p><a href="tel:+919414063100">+91 94140 63100</a></p>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@swastikhomes.in">info@swastikhomes.in</a></p>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon">🕐</div>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Mon–Sat: 9:00 AM – 7:00 PM<br>Sunday: 10:00 AM – 4:00 PM</p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="wa-big-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CTA BANNER
+  ═══════════════════════════════════════════ -->
+  <section class="cta-banner">
+    <div class="cta-circle c1"></div>
+    <div class="cta-circle c2"></div>
+    <div class="container cta-inner">
+      <p class="eyebrow-label gold">Get Started Today</p>
+      <h2 class="cta-title">Ready to Find Your <em>Dream Home?</em></h2>
+      <p class="cta-sub">Free consultation · Zero pressure · Complete transparency</p>
+      <div class="cta-btns">
+        <a href="#contact" class="btn-primary">Book Free Consultation</a>
+        <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="btn-whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Now
+        </a>
+        <a href="tel:+919414063100" class="btn-outline-white">📞 +91 94140 63100</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:16px">
+            <div class="logo-icon">S</div>
+            <div class="logo-text">
+              <span class="logo-name" style="color:#F5F0E8">Swastik <em>Homes</em></span>
+              <span class="logo-tag">A Smarter Way to a Luxury Home</span>
+            </div>
+          </div>
+          <p>Jaipur's most trusted real estate consultancy since 2009. Guided 2,400+ families to their perfect homes across the Pink City.</p>
+          <div class="footer-rating">
+            <span class="fr-star">★</span>
+            <div><strong>4.9 / 5</strong><small>186+ Google Reviews</small></div>
+          </div>
+        </div>
+
+        <!-- Properties -->
+        <div class="footer-col">
+          <h4>Properties</h4>
+          <a href="#properties">Buy Property</a>
+          <a href="#properties">Rent Property</a>
+          <a href="#properties">Commercial</a>
+          <a href="#properties">Plots & Land</a>
+          <a href="#properties">Farmhouses</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Home Loans</a>
+          <a href="#services">Investment Advisory</a>
+          <a href="#services">Legal Verification</a>
+          <a href="#services">Property Valuation</a>
+          <a href="#services">NRI Services</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+          <a href="tel:+919414063100">+91 94140 63100</a>
+          <a href="mailto:info@swastikhomes.in">info@swastikhomes.in</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Swastik Homes. All rights reserved. · Vaishali Nagar, Jaipur, Rajasthan</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">RERA Info</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════
+       WHATSAPP FAB
+  ═══════════════════════════════════════════ -->
+  <a href="https://wa.me/919414063100?text=Hello%20Swastik%20Homes%20Team%2C%20I%20am%20interested%20in%20a%20property.%20Please%20guide%20me." target="_blank" class="wa-fab" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast">✅ Message sent! We'll call you within 30 minutes.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
